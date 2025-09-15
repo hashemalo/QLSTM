@@ -1,6 +1,6 @@
 # Dynamic QLSTM Stock Price Prediction
 
-This project now supports dynamic stock data generation and analysis. You can input any stock ticker and date range, and the system will automatically download the data and run the quantum LSTM model.
+ You can input any stock ticker and date range, and the system will automatically download the data and run the quantum LSTM model.
 
 ## Quick Start
 
